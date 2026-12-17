@@ -1,50 +1,54 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nhận vé mời Hậu Trường</title>
-</head>
-<body>
-  <header>
-    <p>Câu lạc bộ kịch Hậu Trường</p>
-    <nav>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhận vé mời Hậu Trường</title>
+  </head>
+  <body>
+    <header>
+      <p>Câu lạc bộ kịch Hậu Trường</p>
+      <nav>
+        <ul>
+          <li><a href="#vo-dien">Vở diễn</a></li>
+          <li><a href="#nhan-ve">Nhận vé</a></li>
+        </ul>
+      </nav>
+     </header>
+    <main>
+      <h1>Đêm diễn cuối năm: Chiếc Ô Bỏ Quên</h1>
+      <h2 id="vo-dien">Vở diễn</h2>
+      <p>Vở kịch ngắn 50 phút về một chiếc ô bị bỏ quên ở nhà chờ xe buýt và ba người cùng đi tìm chủ của nó.</p>
       <ul>
-        <li><a href="#vo-dien">Vở diễn</a></li>
-        <li><a href="#nhan-ve">Nhận vé</a></li>
+        <li>Ngày diễn: thứ Sáu, 18 tháng 12</li>
+        <li>Nơi diễn: hội trường tầng 3, nhà B</li>
       </ul>
-    </nav>
-  </header>
-  <main>
-    <h1>Đêm diễn cuối năm: Chiếc Ô Bỏ Quên</h1>
-    <h2 id="vo-dien">Vở diễn</h2>
-    <p>Vở kịch ngắn 50 phút về một chiếc ô bị bỏ quên ở nhà chờ xe buýt và ba người cùng đi tìm chủ của nó.</p>
-    <ul>
-      <li><a>Ngày diễn: Thứ Sáu,18 tháng 12</a></li>
-      <li><a>Nơi diễn:hội trường tầng 3,nhà B</a></li>
-    </ul>
-    <h2 id="nhan-ve">Nhận vé mời</h2>
-    <p>Vé miễn phí,mỗi bạn nhận tối đa 2 vé.</p>
-    <form action="/nhan-ve" method="post">
-      <label for="ho-ten">Họ tên</label>
-      <input type="text" id="ho-ten" name="ho_ten" minlength="2" required />
-      <br><br>
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required placeholder="ten@example.com" />
-      <p>Suất diễn:
-        <input type="radio" id="suat-19" name="suat" value="suat_19" required />
-        <label for="suat-19">Suất 19 giờ</label>
-        <input type="radio" id="suat-21" name="suat" value="suat_21" required />
-        <label for="suat-21">Suất 21 giờ</label>
-      </p>
-      <label for="so-ve">Số vé</label>
-      <input type="number" id="so-ve" name="so_ve" min="1" max="2" required placeholder="1" />
-      <br><br>
-      <button type="submit">Nhận vé</button>
-    </form>
-  </main>
-  <footer>
-    <p>Vé gửi qua email trước đêm diễn hai ngày</p>
-  </footer>
-</body>
+      <h2 id="nhan-ve">Nhận vé mời</h2>
+      <p>Vé miễn phí, mỗi bạn nhận tối đa 2 vé.</p>
+      <form action="/nhan-ve" method="post">
+        <p>
+          <label for="ho-ten">Họ tên</label>
+          <input type="text" id="ho-ten" name="ho_ten" minlength="2" required />
+        </p>  
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="ten@example.com" />
+        </p>  
+        <p>Suất diễn:
+          <input type="radio" id="suat-19" name="suat" value="suat_19" required />
+          <label for="suat-19">Suất 19 giờ</label>
+          <input type="radio" id="suat-21" name="suat" value="suat_21" required />
+          <label for="suat-21">Suất 21 giờ</label>
+        </p>
+        <p>
+          <label for="so-ve">Số vé</label>
+          <input type="number" id="so-ve" name="so_ve" value="1" min="1" max="2" required />
+        </p>  
+        <button type="submit">Nhận vé</button>
+      </form>
+    </main>
+    <footer>
+      <p>Vé gửi qua email trước đêm diễn hai ngày.</p>
+    </footer>
+  </body>
 </html>
